@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# Expo cache folders
+.expo/
+.expo-shared/
+
+# environment variables
+.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# package lock (optional)
+package-lock.json
+
+# OS files
+.DS_Store
